@@ -1,0 +1,39 @@
+/* ===== כל הצבעים, הגופנים והפינות נמצאים כאן ===== */
+:root {
+  --font: 'Segoe UI', 'Arial Hebrew', Arial, sans-serif;
+  --font-math: 'Cambria Math', Cambria, 'Times New Roman', serif;
+  --font-lcd: Consolas, 'Courier New', monospace;
+
+  --page: #f3f8fe;
+  --surface: #ffffff;
+  --text: #14284b;
+  --text-soft: #4a5f85;
+  --line: #cfdff2;
+
+  --blue: #1b5fd0;
+  --blue-dark: #12408f;
+  --blue-pale: #e4effc;
+
+  --good: #14794a;
+  --good-pale: #e3f5ec;
+  --partial: #865200;
+  --partial-pale: #fff3d9;
+  --wrong: #a8323a;
+  --wrong-pale: #fdebec;
+
+  /* המחשבון */
+  --calc-body: #46597a;
+  --calc-edge: #33435f;
+  --calc-lcd: #cfe0d2;
+  --calc-ink: #14231c;
+  --calc-key: #26334a;
+  --calc-digit: #eef3fa;
+  --calc-action: #1b5fd0;
+  --calc-shift: #ffd257;
+  --calc-alpha: #ffaaa5;
+  --calc-highlight: #ffc42e;
+
+  --radius: 12px;
+  --radius-large: 18px;
+  --shadow: 0 6px 22px rgba(18, 64, 143, .10);
+}
